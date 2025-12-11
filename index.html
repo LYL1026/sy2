@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>音乐在线播放器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>音乐在线播放器</h1>
+        <div class="student-info">学号：25216950134 | 姓名：刘奕泷</div>
+    </div>
+    
+    <div class="container">
+        <div class="player-section">
+            <!-- 唱片旋转容器 -->
+            <div class="album-container">
+                <div class="album-art" id="album-container">
+                    <div class="album-cover" id="album-cover">
+                        <img id="album-art" src="" alt="专辑封面">
+                    </div>
+                    <div class="vinyl-record" id="vinyl-record">
+                        <div class="record-center"></div>
+                    </div>
+                </div>
+                <div class="needle" id="needle"></div>
+            </div>
+            
+            <div class="song-info">
+                <h2 class="song-title" id="song-title">夜曲</h2>
+                <p class="song-artist" id="song-artist">周杰伦</p>
+            </div>
+            
+            <!-- 进度条部分 -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <div class="time-display">
+                    <span id="current-time">0:00</span>
+                    <span id="total-time">0:00</span>
+                </div>
+            </div>
+            
+            <!-- 播放控制 -->
+            <div class="controls">
+                <button class="control-btn" id="prev-btn">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-btn" id="play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control-btn" id="next-btn">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+            </div>
+            
+            <!-- 音量控制 -->
+            <div class="volume-control">
+                <i class="fas fa-volume-down"></i>
+                <input type="range" class="volume-slider" id="volume-slider" min="0" max="100" value="70">
+                <i class="fas fa-volume-up"></i>
+            </div>
+
+            <!-- 倍速控制 -->
+            <div class="speed-control">
+                <span>倍速:</span>
+                <button class="speed-btn" data-speed="0.5">0.5x</button>
+                <button class="speed-btn active" data-speed="1.0">1.0x</button>
+                <button class="speed-btn" data-speed="1.5">1.5x</button>
+                <button class="speed-btn" data-speed="2.0">2.0x</button>
+            </div>
+        </div>
+        
+        <!-- 播放列表 -->
+        <div class="playlist-section">
+            <h3 class="playlist-title">播放列表</h3>
+            <ul class="playlist" id="playlist"></ul>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>实验二 - 音乐在线播放网站的设计与实现</p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js"></script>
+    <script src="player.js"></script>
+</body>
+</html>
